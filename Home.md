@@ -7,6 +7,6 @@ Includes
 
 ***
 
-### [Setup](/GiteshDalal/serve/wiki/Setup)
+### [Getting started with serve](/GiteshDalal/serve/wiki/Getting-Started)
 
 ***
