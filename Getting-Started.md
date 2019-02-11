@@ -8,6 +8,9 @@ Refer to [Docker site](https://docs.docker.com/compose/install/#install-compose)
 ### Vault
 Refer to [Vault site](https://learn.hashicorp.com/vault/getting-started/install) for installation instructions
 
+### MySQL 5.7
+Refer to [MySQL site](https://dev.mysql.com/doc/mysql-installation-excerpt/5.5/en/) for installation instructions
+
 ***
 
 # Setup
@@ -22,4 +25,10 @@ Refer to [Vault site](https://learn.hashicorp.com/vault/getting-started/install)
 
 5. Run `cd ../serve/ && ./gradlew clean build` using linux terminal or `cd ..\serve\ && gradlew.bat clean build` on windows console
 
-## Running microservices on local machine
+
+***
+
+## Running microservices manually
+
+## Running using docker
+1. Verify docker compose is installed by running following command `docker-compose --version`
