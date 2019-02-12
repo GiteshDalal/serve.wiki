@@ -109,3 +109,8 @@ java -jar authservice/build/libs/authservice-1.0.jar
 ```
 java -jar <path_to_service_jar_file>
 ```
+
+## Stopping microservices
+* Docker - Run following command `docker-compose down`
+
+* Local - Press `ctrl + c` in terminal/console to stop service
