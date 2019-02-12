@@ -27,6 +27,11 @@ Refer to [MySQL site](https://dev.mysql.com/doc/mysql-installation-excerpt/5.5/e
 
 
 ***
+## Running for the first time
+### Update Configuration
+configservice is used for centralized configurations. By default it is making use of [serve-configuration repository](https://github.com/GiteshDalal/serve-configurations.git).
+You can change it by updating 
+`spring.cloud.config.server.git.uri` in `configservice > src > main > resources > bootstrap.yml`
 
 ## Running microservices manually
 
