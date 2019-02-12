@@ -50,9 +50,9 @@ Default auth token: 47d1d790-0cce-384f-5a28-3cf2eb9e5489
 
 ## Running microservices
 
-1. Start Vault using bellow mentiond command
+1. Start Vault in development mode
 ```
-vault server -dev-root-token-id=47d1d790-0cce-384f-5a28-3cf2eb9e5489
+vault server -dev -dev-root-token-id=47d1d790-0cce-384f-5a28-3cf2eb9e5489
 ```
 -dev-root-token-id argument lets vault know that instead of generating a token, use the mentioned one
 
