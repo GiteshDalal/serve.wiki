@@ -48,7 +48,7 @@ Default auth token: 47d1d790-0cce-384f-5a28-3cf2eb9e5489
 
 ***
 
-## Running microservices
+## Starting microservices
 ### With Docker
 
 * Linux/Mac - Open terminal in `serve/` folder and then run following command
@@ -109,6 +109,8 @@ java -jar authservice/build/libs/authservice-1.0.jar
 ```
 java -jar <path_to_service_jar_file>
 ```
+
+***
 
 ## Stopping microservices
 * Docker - Run following command `docker-compose down`
