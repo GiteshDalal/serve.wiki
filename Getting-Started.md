@@ -25,15 +25,28 @@ Refer to [MySQL site](https://dev.mysql.com/doc/mysql-installation-excerpt/5.5/e
 
 5. Run `cd ../serve/ && ./gradlew clean build` using linux terminal or `cd ..\serve\ && gradlew.bat clean build` on windows console
 
-
 ***
-## Running for the first time
-### Update Configuration
-configservice is used for centralized configurations. By default it is making use of [serve-configuration repository](https://github.com/GiteshDalal/serve-configurations.git).
+
+## Initialize System
+### Updating centralized configuration
+The configservice is used for centralized configurations. By default it is making use of [serve-configuration repository](https://github.com/GiteshDalal/serve-configurations.git).
 You can change it by updating 
 `spring.cloud.config.server.git.uri` property in file `configservice > src > main > resources > bootstrap.yml`
 
-## Running microservices manually
+### Updating security configuration
+All the security-related configurations, i.e. keys, usernames, passwords etc, are stored using Vault. On startup Vault imports configurations using json files located in `vault` folder. 
+* All json files should be updated with real configuration values before starting the microservices.
 
-## Running using docker
-1. Verify docker compose is installed by running following command `docker-compose --version`
+***
+
+## Running microservices
+
+1. Start Vault
+
+### Manually
+
+2. 
+
+### With Docker
+
+2. `docker-compose up`
