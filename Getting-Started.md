@@ -40,6 +40,12 @@ You can change it by updating
 All the security-related configurations, i.e. keys, usernames, passwords etc, are stored using Vault. On startup Vault imports configurations using json files located in `vault` folder. 
 * All json files should be updated with real configuration values before starting the microservices.
 
+### Vault authentication
+All microservices which are dependent on Vault for configuration have vault related properties in configuration file `resources > bootstrap.yml`. One of these is an authentication token which is used to connect to Vault. 
+```
+Default auth token: 47d1d790-0cce-384f-5a28-3cf2eb9e5489
+```
+
 ***
 
 ## Running microservices
