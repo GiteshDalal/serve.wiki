@@ -67,36 +67,43 @@ vault server -dev -dev-root-token-id=47d1d790-0cce-384f-5a28-3cf2eb9e5489
 ```
 -dev-root-token-id argument lets vault know that instead of generating a token, use the mentioned one
 
+
 2. Import vault configurations. Open terminal/gitbash in `serve/vault` directory and run following command
 ```
 export VAULT_ADDR='http://127.0.0.1:8200' && ./init.sh 47d1d790-0cce-384f-5a28-3cf2eb9e5489
 ```
 
+
 3. Run `./gradlew clean build` in `serve/` folder to generate jar files
 
+
 4. Start `discoveryservice` first as every service is dependent on it.
-Open new terminal/console in `serve` folder and then run
+Open a new terminal/console in `serve` folder and then run
 ```
 java -jar discoveryservice/build/libs/discoveryservice-1.0.jar
 ```
 
+
 5. Start `configservice` second as most services are dependent on it for loading configurations.
-Open new terminal/console in `serve` folder and then run
+Open a new terminal/console in `serve` folder and then run
 ```
 java -jar configservice/build/libs/configservice-1.0.jar
 ```
 
-6. Start `edgeservice` now as api calls go through edge service.
-Open new terminal/console in `serve` folder and then run
+
+6. Start `edgeservice` now as API calls go through edge service.
+Open a new terminal/console in `serve` folder and then run
 ```
 java -jar edgeservice/build/libs/edgeservice-1.0.jar
 ```
 
+
 7. Start `authservice` next as all services are dependent on it for authentication.
-Open new terminal/console in `serve` folder and then run
+Open a new terminal/console in `serve` folder and then run
 ```
 java -jar authservice/build/libs/authservice-1.0.jar
 ```
+
 
 8. Start rest of the services using the same command, each in a separate terminal/console
 ```
