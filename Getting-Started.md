@@ -49,17 +49,25 @@ Default auth token: 47d1d790-0cce-384f-5a28-3cf2eb9e5489
 ***
 
 ## Running microservices
+### With Docker
 
-1. Start Vault in development mode
+* Linux/Mac - Open terminal in `serve/` folder and then run following command
+```
+sudo docker-compose up
+```
+* Windows   - Run powershell as an administrator, navigate to `serve/` folder, and then enter following command 
+```
+docker-compose up
+```
+
+### Manually (on local)
+1. Start Vault in development mode. Run following command in terminal/powershell
 ```
 vault server -dev -dev-root-token-id=47d1d790-0cce-384f-5a28-3cf2eb9e5489
 ```
 -dev-root-token-id argument lets vault know that instead of generating a token, use the mentioned one
 
-### Manually
-
-2. 
-
-### With Docker
-
-2. `docker-compose up`
+2. Import vault configurations. Open terminal/gitbash in `serve/vault` directory and run following command
+```
+export VAULT_ADDR='http://127.0.0.1:8200' && ./init.sh 47d1d790-0cce-384f-5a28-3cf2eb9e5489
+```
