@@ -83,7 +83,6 @@ Open a new terminal/console in `serve` folder and then run
 java -jar discoveryservice/build/libs/discoveryservice-1.0.jar
 ```
 
-
 5. Start `configservice` second as most services are dependent on it for loading configurations.
 Open a new terminal/console in `serve` folder and then run
 ```
@@ -104,11 +103,12 @@ Open a new terminal/console in `serve` folder and then run
 java -jar authservice/build/libs/authservice-1.0.jar
 ```
 
-
 8. Start rest of the services using the same command, each in a separate terminal/console
 ```
 java -jar <path_to_service_jar_file>
 ```
+
+> **NOTE:** Each service can also be started by running `<service>Application.main()` using IDE
 
 ***
 
