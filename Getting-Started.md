@@ -1,4 +1,7 @@
 ## Prerequisites
+### Java 1.8 JDK
+Refer to [Oracle site](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) for installation instructions
+
 ### Lombok for IDE
 Install lombok plugin for your IDE (Recommended IDE - [Intellij IDEA Community Edition](https://www.jetbrains.com/idea/download/#section=linux)). Refer to [Lombok site](https://projectlombok.org/setup/overview) for installation instructions
 
