@@ -1,22 +1,10 @@
 ## Prerequisites
-### Java 1.8 JDK
-Refer to [Oracle site](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) for installation instructions
-
-### Lombok for IDE
-Install lombok plugin for your IDE (Recommended IDE - [Intellij IDEA Community Edition](https://www.jetbrains.com/idea/download/#section=linux)). Refer to [Lombok site](https://projectlombok.org/setup/overview) for installation instructions
-
-### Docker Compose
-Refer to [Docker site](https://docs.docker.com/compose/install/#install-compose) for installation instructions
-
-### Vault
-Refer to [Vault site](https://learn.hashicorp.com/vault/getting-started/install) for installation instructions
-
-### MySQL 5.7
-Refer to [MySQL site](https://dev.mysql.com/doc/mysql-installation-excerpt/5.5/en/) for installation instructions
-
-### GitBash - For windows only
-Refer to [Git site](https://gitforwindows.org/) for installation instructions
-
+1. [Java 1.8 JDK](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+2. [Lombok](https://projectlombok.org/setup/overview) for IDE (Recommended IDE - [Intellij IDEA Community Edition](https://www.jetbrains.com/idea/download/#section=linux))
+3. [Docker Compose](https://docs.docker.com/compose/install/#install-compose)
+4. [Vault](https://learn.hashicorp.com/vault/getting-started/install)
+5. [MySQL 5.7](https://dev.mysql.com/doc/mysql-installation-excerpt/5.5/en/)
+6. [GitBash](https://gitforwindows.org/) - For windows only
 ***
 
 # Setup
