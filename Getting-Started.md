@@ -99,7 +99,6 @@ Open a new terminal/console in `serve` folder and then run
 java -jar edgeservice/build/libs/edgeservice-1.0.jar
 ```
 
-
 7. Start `authservice` next as all services are dependent on it for authentication.
 Open a new terminal/console in `serve` folder and then run
 ```
@@ -112,6 +111,8 @@ java -jar <path_to_service_jar_file>
 ```
 
 > **NOTE:** Each service can also be started by running `<service>Application.main()` using IDE
+
+> **IMPORTANT:** You can run `./gradlew clean :authservice:test` to run initTestUserAndClientData(), this will add some users in db for testing purposes
 
 ***
 
