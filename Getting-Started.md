@@ -112,7 +112,7 @@ java -jar <path_to_service_jar_file>
 
 > **NOTE:** Each service can also be started by running `<service>Application.main()` using IDE
 
-> **IMPORTANT:** You can run `./gradlew :authservice:test` to run initTestUserAndClientData(), this will add some users in db for testing purposes
+> **IMPORTANT:** You can run `./gradlew :authservice:test` to run `AuthApplicationDataTest.initTestUserAndClientData()`, this will add some users in db for testing purposes
 
 ***
 
