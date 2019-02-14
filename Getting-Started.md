@@ -29,7 +29,7 @@ Refer to (Git site)[https://gitforwindows.org/] for installation instructions
 
 4. Import `serve/` as a gradle project into IDE. In case of Intellij, check following boxes while importing project : `Use auto-import` and `create directories for empty content roots automatically`
 
-5. Run `cd ../serve/ && ./gradlew clean build` using linux terminal or `cd ..\serve\ && gradlew.bat clean build` on windows console
+5. Run `cd ../serve/ && ./gradlew clean build -x test` using linux terminal or `cd ..\serve\ && gradlew.bat clean build -x test` on windows console
 
 ***
 
@@ -77,7 +77,7 @@ export VAULT_ADDR='http://127.0.0.1:8200' && ./init.sh 47d1d790-0cce-384f-5a28-3
 ```
 
 
-3. Run `./gradlew clean build` in `serve/` folder to generate jar files
+3. Run `./gradlew clean build -x test` in `serve/` folder to generate jar files
 
 
 4. Start `discoveryservice` first as every service is dependent on it.
