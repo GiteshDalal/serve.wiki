@@ -15,7 +15,7 @@ Refer to [Vault site](https://learn.hashicorp.com/vault/getting-started/install)
 Refer to [MySQL site](https://dev.mysql.com/doc/mysql-installation-excerpt/5.5/en/) for installation instructions
 
 ### GitBash - For windows only
-Refer to (Git site)[https://gitforwindows.org/] for installation instructions
+Refer to [Git site](https://gitforwindows.org/) for installation instructions
 
 ***
 
