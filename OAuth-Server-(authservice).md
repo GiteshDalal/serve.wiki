@@ -9,12 +9,12 @@ Following grant types are supported:
 
 > Open `http://localhost:8090` in browser to verify authservice is running
 
-> ![Serve - OAuth Server](https://raw.githubusercontent.com/GiteshDalal/serve/master/wiki/authservice/Serve%20-%20OAuth%20Server.png)
+> ![Serve - OAuth Server](https://github.com/GiteshDalal/serve/blob/master/wiki/authservice/Serve%20-%20OAuth%20Server.png)
 
 ## Grant Types
 ### authorization_code (Recommended)
 
-![grant_type:authorization_code](https://raw.githubusercontent.com/GiteshDalal/serve/master/wiki/authservice/authservice-grant_type(authorization_code).png)
+![grant_type:authorization_code](https://github.com/GiteshDalal/serve/blob/master/wiki/authservice/authservice-grant_type(authorization_code).png)
 
 1. Client sends request to authservice 
 ```
@@ -23,13 +23,14 @@ curl --location --request GET "http://localhost:8090/oauth/authorize?client_id=c
 ```
 
 2. authservice checks if user is logged in, if not then asks user to login else jumps to step 3
-![Serve - Login](https://raw.githubusercontent.com/GiteshDalal/serve/master/wiki/authservice/Serve%20-%20Login.png)
+
+![Serve - Login](https://github.com/GiteshDalal/serve/blob/master/wiki/authservice/Serve%20-%20Login.png)
 
 3. User is shown the list of scopes/access rights that client is requesting authorization for. User is given the option to make changes to allowed scopes if needed
-![Serve - Authorize](https://raw.githubusercontent.com/GiteshDalal/serve/master/wiki/authservice/Serve%20-%20Authorize.png)
+
+![Serve - Authorize](https://github.com/GiteshDalal/serve/blob/master/wiki/authservice/Serve%20-%20Authorize.png)
 
 4. authservice redirects with a code to the redirect_uri
-![Serve - Login](https://raw.githubusercontent.com/GiteshDalal/serve/master/wiki/authservice/Serve%20-%20Login.png)
 
 5. Client requests for access_token and refresh_token from authservice using the code from previous step
 ```
@@ -47,7 +48,9 @@ curl -u CLIENT_ID:PASSWORD --location --request POST "http://localhost:8090/oaut
 ```
 
 ### password (Not Recommended)
-![grant_type:password](https://raw.githubusercontent.com/GiteshDalal/serve/master/wiki/authservice/authservice-grant_type(password).png)
+
+![grant_type:password](https://github.com/GiteshDalal/serve/blob/master/wiki/authservice/authservice-grant_type(password).png)
+
 1. Client sends request to authservice with user credentials
 ```
 curl -u CLIENT_ID:PASSWORD --location --request GET "http://localhost:8090/oauth/token_key" \
@@ -59,8 +62,11 @@ curl -u CLIENT_ID:PASSWORD --location --request GET "http://localhost:8090/oauth
 
 ## Error Pages
 * Page not found
-![404](https://raw.githubusercontent.com/GiteshDalal/serve/master/wiki/authservice/Serve%20-%20Page%20not%20found.png)
+
+![404](https://github.com/GiteshDalal/serve/blob/master/wiki/authservice/Serve%20-%20Page%20not%20found.png)
 * Internal server error
-![500](https://raw.githubusercontent.com/GiteshDalal/serve/master/wiki/authservice/Serve%20-%20Internal%20server%20error.png)
+
+![500](https://github.com/GiteshDalal/serve/blob/master/wiki/authservice/Serve%20-%20Internal%20server%20error.png)
 * OAuth related error
-![OAuth error](https://raw.githubusercontent.com/GiteshDalal/serve/master/wiki/authservice/Serve%20-%20OAuth%20Error.png)
+
+![OAuth error](https://github.com/GiteshDalal/serve/blob/master/wiki/authservice/Serve%20-%20OAuth%20Error.png)
