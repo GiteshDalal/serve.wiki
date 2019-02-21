@@ -7,7 +7,9 @@ Following grant types are supported:
 * password
 
 > Depends on _MySql, Vault, discoveryservice and configservice_
+
 > Open `http://localhost:8090` in browser to verify authservice is running
+
 > ![Serve - OAuth Server](https://raw.githubusercontent.com/GiteshDalal/serve/master/wiki/authservice/Serve%20-%20OAuth%20Server.png)
 
 ## Grant Types
