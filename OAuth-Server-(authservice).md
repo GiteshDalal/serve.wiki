@@ -1,4 +1,4 @@
-authservice supports OAuth2 authentication and by default it's being used by all of the Serve framework microservices to authenticate requests.
+Authservice supports OAuth2 authentication and by default it's being used by all of the Serve framework microservices to authenticate requests.
 
 Following grant types are supported:
 * authorization_code
